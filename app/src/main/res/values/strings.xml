@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Practical3</string>
+    <string name="dial_number_btn_txt">Call Now</string>
+    <string name="web_open_btn_txt">Open Web</string>
+    <string name="profile_btn_txt">Open Profile</string>
+    <string name="productName">Product</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+</resources>
